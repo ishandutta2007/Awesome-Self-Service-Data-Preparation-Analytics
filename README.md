@@ -150,7 +150,7 @@ The global **Self-Service Data Preparation & Analytics** market is estimated at 
 
 ## 🤝 How to Contribute
 
-Contributions are welcome! Feel free to open a Pull Request to add new tools, update pricing/star counts, or improve descriptions.
+Contributions are welcome! Feel free to open a Pull Request to add new tools, update pricing/Stars_Counts, or improve descriptions.
 
 ## ⭐ Star History
 
